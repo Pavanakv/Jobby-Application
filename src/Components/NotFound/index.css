@@ -1,0 +1,45 @@
+.notfound-container {
+  background-color: #000000;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.notfound-image {
+  width: 70%;
+  max-width: 350px;
+  margin-bottom: 20px;
+}
+
+.notfound-heading {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.notfound-description {
+  color: #cbd5e1;
+  font-size: 16px;
+  max-width: 400px;
+  line-height: 24px;
+}
+
+@media (min-width: 768px) {
+  .notfound-image {
+    width: 40%;
+    max-width: 450px;
+  }
+
+  .notfound-heading {
+    font-size: 32px;
+  }
+
+  .notfound-description {
+    font-size: 18px;
+  }
+}

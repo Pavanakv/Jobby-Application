@@ -1,0 +1,78 @@
+.similar-job-card {
+  background-color: #272727;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  list-style-type: none;
+  width: 100%;
+  max-width: 350px;
+}
+
+.similar-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.similar-company-logo {
+  width: 50px;
+  height: 50px;
+}
+
+.similar-title {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 0;
+}
+
+.similar-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.star-icon {
+  color: gold;
+  font-size: 16px;
+}
+
+.similar-rating p {
+  color: #ffffff;
+  margin: 0;
+  font-size: 14px;
+}
+
+.similar-sec-title {
+  margin-top: 20px;
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.similar-desc {
+  color: #cbd5e1;
+  font-size: 14px;
+  margin-top: 6px;
+  line-height: 1.6;
+}
+
+.similar-info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.similar-info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.similar-info-icon {
+  color: #ffffff;
+}
+
+.similar-info-item p {
+  color: #cbd5e1;
+  font-size: 14px;
+}

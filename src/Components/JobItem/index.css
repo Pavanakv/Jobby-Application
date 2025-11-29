@@ -1,0 +1,111 @@
+.job-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.job-card {
+  background-color: #272727;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  list-style-type: none;
+  transition: 0.2s;
+}
+
+.job-card:hover {
+  background-color: #303030;
+}
+
+.job-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.company-logo {
+  width: 55px;
+  height: 55px;
+}
+
+.title-rating-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.job-title {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.star-icon {
+  color: #fbbf24;
+  font-size: 18px;
+}
+
+.rating-text {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.job-mid {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.loc-type-row {
+  display: flex;
+  gap: 25px;
+}
+
+.icon-text {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.loc-icon {
+  width: 23px;
+  height: 23px;
+  color: #ffffff;
+}
+.bag-icon {
+  color: #cbd5e1;
+  font-size: 18px;
+}
+
+.loc-text,
+.type-text {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.package-text {
+  color: #cbd5e1;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.divider {
+  border-color: #475569;
+  margin: 18px 0;
+}
+
+.desc-title {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.desc-text {
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.6;
+}
